@@ -14,12 +14,8 @@ extra_balls:
 shots:
   outlane2eb:
     switches:
-      - s_pop_upper
-      - s_pop_mid
-      - s_pop_lower_left
-      - s_pop_lower_right
-      - s_slingshot_left
-      - s_slingshot_right
+      - s_pop_top
+      - s_pop_bottom
       - s_drain
       - s_spinner
       - s_top_saucer
@@ -38,11 +34,7 @@ shots:
       - s_crater_2
       - s_crater_3
       - s_crater_4
-      - s_10pt_top
-      - s_10pt_left_targets
-      - s_10pt_right_targets
-      - s_10pt_left_upper
-      - s_10pt_left_mid
+      - s_10pt
       - s_spot_target
       - s_outlane_right
       - s_outlane_left

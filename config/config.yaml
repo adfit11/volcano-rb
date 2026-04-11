@@ -3,19 +3,16 @@ config:
   - assets.yaml
   - coils.yaml
   - balldevices.yaml
-  - displays.yaml
   - hardware.yaml
-  - keyboard.yaml
   - lights.yaml
   - switches.yaml
-  - widgetstyles.yaml
   - segmentdisplays.yaml
   - credits.yaml
-  - sound.yaml
   - settings.yaml
   - variables.yaml
   - droptargets.yaml
   - statemachines.yaml
+  - bcp.yaml
 
 modes:
 # base modules
@@ -24,12 +21,10 @@ modes:
   - tilt
   - displays
   - service
-  - service_dmd
   - credits
   - high_score
   - bonus
   - match
-  - tilt
 # game logic
   - basepops
   - multiball

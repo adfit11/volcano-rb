@@ -5,25 +5,15 @@ mode:
   priority: 100
 
 shots:
-  pop_upper:
-    switch: s_pop_upper
-  pop_mid:
-    switch: s_pop_mid
-  pop_lower_left:
-    switch: s_pop_lower_left
-  pop_lower_right:
-    switch: s_pop_lower_right
+  pop_top:
+    switch: s_pop_top
+  pop_bottom:
+    switch: s_pop_bottom
 
 variable_player:
-  pop_upper_hit{settings.balls_per_game==3}:
+  pop_top_hit{settings.balls_per_game==3}:
     score: 1000
-  pop_upper_hit{settings.balls_per_game==5}:
+  pop_top_hit{settings.balls_per_game==5}:
     score: 100
-  pop_mid_hit{settings.balls_per_game==3}:
-    score: 1000
-  pop_mid_hit{settings.balls_per_game==5}:
-    score: 100
-  pop_lower_left_hit:
-    score: 100
-  pop_lower_right_hit:
+  pop_bottom_hit:
     score: 100

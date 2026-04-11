@@ -4,7 +4,6 @@ credits:
   max_credits: 20
   credits_string: CREDITS
   free_play_string: FREE PLAY
-  service_credits_switch: s_service_esc
   switches:
     - switch: s_coin_center
       type: dollars

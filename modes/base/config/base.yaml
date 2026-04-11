@@ -44,7 +44,7 @@ variable_player:
 
 shots:
   10pt_standing:
-    switch: s_10pt_top, s_10pt_left_targets, s_10pt_right_targets, s_10pt_left_upper, s_10pt_left_mid
+    switch: s_10pt
   freeze:
     switch: s_freeze
     mark_playfield_active: false
@@ -64,6 +64,7 @@ extra_balls:
   special_extra_ball:
     award_events: award_special_extra_ball
 
-sound_player:
-  base_setup:
-    beep
+# sound_player removed — sounds: section gone in MPF 0.80; re-add when GMC audio is configured
+# sound_player:
+#   base_setup:
+#     beep

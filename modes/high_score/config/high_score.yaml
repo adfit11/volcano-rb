@@ -9,9 +9,9 @@ high_score:
   _overwrite: true
   enter_initials_timeout: 0
   # define your high score categories and the awards
-  categories: !!omap
-    - score:
-        - GRAND CHAMPION
+  categories:
+    score:
+      - GRAND CHAMPION
   defaults:
     score:
       - AAA: 80000
